@@ -18,7 +18,7 @@ export AMI_ID="ami-02b3d83d84b07786d"
 
 export INSTANCE_ID="i-08a57dc7667d5f520"
 
-export PUBLIC_IP="3.237.96.14"
+export PUBLIC_IP="3.xxx.xx.14"
 
 export SNS_TOPIC_ARN="arn:aws:sns:us-east-1:203637464233:m8-lab4-security-alerts"
 
